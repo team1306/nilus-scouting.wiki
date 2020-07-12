@@ -1,0 +1,1 @@
+Welcome to the nilus-scouting wiki! Most of the dev environment stuff is found on the ReadMe: head there for instructions on how to get started. This wiki will primarily deal with documenting the project, especially the nit picky stuff that can cause hidden errors.
